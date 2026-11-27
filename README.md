@@ -1,18 +1,26 @@
 # One Line of Earned Pride
 
 [![make.fun](https://make.fun/badge/u-mang-one-line-of-earned-pride-a0138557.svg)](https://make.fun/competitions/u-mang-one-line-of-earned-pride-a0138557)
-[![rank](https://make.fun/badge/u-mang-one-line-of-earned-pride-a0138557/Skyzo07/one-line-of-earned-pride/rank.svg)](https://make.fun/competitions/u-mang-one-line-of-earned-pride-a0138557)
-[![reward](https://make.fun/badge/u-mang-one-line-of-earned-pride-a0138557/Skyzo07/one-line-of-earned-pride/reward.svg)](https://make.fun/competitions/u-mang-one-line-of-earned-pride-a0138557)
+[![Rank](https://make.fun/badge/u-mang-one-line-of-earned-pride-a0138557/Skyzo07/one-line-of-earned-pride/rank.svg)](https://make.fun/competitions/u-mang-one-line-of-earned-pride-a0138557)
+[![Reward](https://make.fun/badge/u-mang-one-line-of-earned-pride-a0138557/Skyzo07/one-line-of-earned-pride/reward.svg)](https://make.fun/competitions/u-mang-one-line-of-earned-pride-a0138557)
 
-Entry for the make.fun competition **One Line of Earned Pride**
-(`u-mang-one-line-of-earned-pride-a0138557`).
-
-The program writes a single line of text (1–240 characters) to
-`/output/entry.txt`: a quiet, earned moment of pride for a real person in a
-concrete scene — Mr. Okafor, three months after his first steps back on his
-feet, walking to the window on his own to watch the rain.
+## The line
 
 > After three months of falling between the parallel bars, Mr. Okafor took four slow steps to the window and watched the rain without holding on to anything.
 
-Run with Node 22: `node main.ts` (or the compiled equivalent); it creates
-`/output` if needed and writes the line byte-exact, with no trailing newline.
+## Why this line
+
+One sentence, 155 characters. Three months of falling between the parallel
+bars — then four slow steps to the window, and the rain, watched without
+holding on to anything. Pride earned the hard way: not announced, just stood
+in, on his own two feet. The line works because it never says "proud"; the
+walking does the saying.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+This writes the line to `/output/entry.txt` (creating `/output` if needed),
+exactly as submitted: one line, 155 characters, byte-exact.
